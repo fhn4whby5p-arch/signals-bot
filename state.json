@@ -21,7 +21,7 @@
    "stage": "open",
    "closed": false,
    "r": 0.0,
-   "checked": 1797368400000,
+   "checked": 1797372900000,
    "msg_id": null
   },
   {
@@ -45,7 +45,7 @@
    "stage": "open",
    "closed": false,
    "r": 0.0,
-   "checked": 1797368400000,
+   "checked": 1797372900000,
    "msg_id": null
   },
   {
@@ -69,7 +69,7 @@
    "stage": "open",
    "closed": false,
    "r": 0.0,
-   "checked": 1797368400000,
+   "checked": 1797372900000,
    "msg_id": null
   },
   {
@@ -93,7 +93,7 @@
    "stage": "open",
    "closed": false,
    "r": 0.0,
-   "checked": 1797368400000,
+   "checked": 1797372900000,
    "msg_id": null
   },
   {
@@ -101,7 +101,7 @@
    "i": 298,
    "side": "SHORT",
    "entry": 5.603,
-   "sl": 5.654648999999999,
+   "sl": 5.603,
    "tp1": 5.551351,
    "tp2": 5.499702000000001,
    "risk": 0.05164899999999939,
@@ -114,10 +114,10 @@
    "t": 1797363900000,
    "T": 1797364799999,
    "symbol": "AVAXUSDT",
-   "stage": "open",
+   "stage": "tp1",
    "closed": false,
    "r": 0.0,
-   "checked": 1797368400000,
+   "checked": 1797372900000,
    "msg_id": null
   },
   {
@@ -141,7 +141,7 @@
    "stage": "open",
    "closed": false,
    "r": 0.0,
-   "checked": 1797368400000,
+   "checked": 1797372900000,
    "msg_id": null
   },
   {
@@ -149,7 +149,7 @@
    "i": 298,
    "side": "SHORT",
    "entry": 437.84,
-   "sl": 440.38994999999994,
+   "sl": 437.84,
    "tp1": 435.29005,
    "tp2": 432.74010000000004,
    "risk": 2.549949999999967,
@@ -162,10 +162,10 @@
    "t": 1797367500000,
    "T": 1797368399999,
    "symbol": "BNBUSDT",
-   "stage": "open",
+   "stage": "tp1",
    "closed": false,
    "r": 0.0,
-   "checked": 1797368400000,
+   "checked": 1797372900000,
    "msg_id": null
   }
  ],
