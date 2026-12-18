@@ -21,7 +21,7 @@
    "stage": "open",
    "closed": false,
    "r": 0.0,
-   "checked": 1797562800000,
+   "checked": 1797565500000,
    "msg_id": null
   },
   {
@@ -45,7 +45,7 @@
    "stage": "open",
    "closed": false,
    "r": 0.0,
-   "checked": 1797562800000,
+   "checked": 1797565500000,
    "msg_id": null
   },
   {
@@ -69,7 +69,7 @@
    "stage": "open",
    "closed": false,
    "r": 0.0,
-   "checked": 1797562800000,
+   "checked": 1797565500000,
    "msg_id": null
   },
   {
@@ -93,7 +93,7 @@
    "stage": "open",
    "closed": false,
    "r": 0.0,
-   "checked": 1797562800000,
+   "checked": 1797565500000,
    "msg_id": null
   },
   {
@@ -117,7 +117,31 @@
    "stage": "open",
    "closed": false,
    "r": 0.0,
-   "checked": 1797562800000,
+   "checked": 1797565500000,
+   "msg_id": null
+  },
+  {
+   "swing_i": 282,
+   "i": 298,
+   "side": "LONG",
+   "entry": 0.04581,
+   "sl": 0.04532463,
+   "tp1": 0.046295369999999995,
+   "tp2": 0.046780739999999994,
+   "risk": 0.00048536999999999886,
+   "rsi": 40.42194484006953,
+   "rsi_prev": 34.69450829375711,
+   "ema50": 0.04632579769223536,
+   "ema200": 0.045599546006185855,
+   "atr": 0.0002779417697403306,
+   "vol_ratio": 0.7543335020740528,
+   "t": 1797564600000,
+   "T": 1797565499999,
+   "symbol": "DOGEUSDT",
+   "stage": "open",
+   "closed": false,
+   "r": 0.0,
+   "checked": 1797565500000,
    "msg_id": null
   }
  ],
@@ -853,6 +877,7 @@
   "LINKUSDT-1797552000000",
   "SUIUSDT-1797552000000",
   "LTCUSDT-1797552000000",
-  "ETHUSDT-1797556500000"
+  "ETHUSDT-1797556500000",
+  "DOGEUSDT-1797564600000"
  ]
 }
