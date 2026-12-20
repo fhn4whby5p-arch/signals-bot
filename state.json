@@ -21,7 +21,7 @@
    "stage": "open",
    "closed": false,
    "r": 0.0,
-   "checked": 1797751800000,
+   "checked": 1797754500000,
    "msg_id": null
   },
   {
@@ -29,7 +29,7 @@
    "i": 298,
    "side": "LONG",
    "entry": 0.04943,
-   "sl": 0.04888107,
+   "sl": 0.04943,
    "tp1": 0.049978930000000005,
    "tp2": 0.05052786000000001,
    "risk": 0.000548930000000003,
@@ -42,10 +42,10 @@
    "t": 1797738300000,
    "T": 1797739199999,
    "symbol": "DOGEUSDT",
-   "stage": "open",
+   "stage": "tp1",
    "closed": false,
    "r": 0.0,
-   "checked": 1797751800000,
+   "checked": 1797754500000,
    "msg_id": null
   },
   {
@@ -69,7 +69,7 @@
    "stage": "open",
    "closed": false,
    "r": 0.0,
-   "checked": 1797751800000,
+   "checked": 1797754500000,
    "msg_id": null
   },
   {
@@ -93,7 +93,7 @@
    "stage": "open",
    "closed": false,
    "r": 0.0,
-   "checked": 1797751800000,
+   "checked": 1797754500000,
    "msg_id": null
   }
  ],
