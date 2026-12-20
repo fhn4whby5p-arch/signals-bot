@@ -5,7 +5,7 @@
    "i": 298,
    "side": "LONG",
    "entry": 1548.29,
-   "sl": 1529.67879,
+   "sl": 1548.29,
    "tp1": 1566.90121,
    "tp2": 1585.51242,
    "risk": 18.61121000000003,
@@ -18,10 +18,10 @@
    "t": 1797706800000,
    "T": 1797707699999,
    "symbol": "ETHUSDT",
-   "stage": "open",
+   "stage": "tp1",
    "closed": false,
    "r": 0.0,
-   "checked": 1797723900000,
+   "checked": 1797725700000,
    "msg_id": null
   },
   {
@@ -45,7 +45,7 @@
    "stage": "open",
    "closed": false,
    "r": 0.0,
-   "checked": 1797723900000,
+   "checked": 1797725700000,
    "msg_id": null
   }
  ],
