@@ -21,7 +21,7 @@
    "stage": "open",
    "closed": false,
    "r": 0.0,
-   "checked": 1797947100000,
+   "checked": 1797949800000,
    "msg_id": null
   },
   {
@@ -45,7 +45,7 @@
    "stage": "open",
    "closed": false,
    "r": 0.0,
-   "checked": 1797947100000,
+   "checked": 1797949800000,
    "msg_id": null
   },
   {
@@ -69,7 +69,7 @@
    "stage": "open",
    "closed": false,
    "r": 0.0,
-   "checked": 1797947100000,
+   "checked": 1797949800000,
    "msg_id": null
   },
   {
@@ -93,7 +93,31 @@
    "stage": "tp1",
    "closed": false,
    "r": 0.0,
-   "checked": 1797947100000,
+   "checked": 1797949800000,
+   "msg_id": null
+  },
+  {
+   "swing_i": 285,
+   "i": 298,
+   "side": "SHORT",
+   "entry": 42.19,
+   "sl": 42.60256,
+   "tp1": 41.77744,
+   "tp2": 41.36488,
+   "risk": 0.41255999999999915,
+   "rsi": 57.598807918859116,
+   "rsi_prev": 63.57760700646775,
+   "ema50": 41.87586288114304,
+   "ema200": 42.23825314538723,
+   "atr": 0.2253602804729111,
+   "vol_ratio": 2.022560823207063,
+   "t": 1797948900000,
+   "T": 1797949799999,
+   "symbol": "LTCUSDT",
+   "stage": "open",
+   "closed": false,
+   "r": 0.0,
+   "checked": 1797949800000,
    "msg_id": null
   }
  ],
@@ -1578,6 +1602,7 @@
   "BTCUSDT-1797931800000",
   "BNBUSDT-1797931800000",
   "SUIUSDT-1797931800000",
-  "ADAUSDT-1797937200000"
+  "ADAUSDT-1797937200000",
+  "LTCUSDT-1797948900000"
  ]
 }
