@@ -21,7 +21,7 @@
    "stage": "open",
    "closed": false,
    "r": 0.0,
-   "checked": 1797938100000,
+   "checked": 1797940800000,
    "msg_id": null
   },
   {
@@ -45,7 +45,7 @@
    "stage": "open",
    "closed": false,
    "r": 0.0,
-   "checked": 1797938100000,
+   "checked": 1797940800000,
    "msg_id": null
   },
   {
@@ -69,7 +69,7 @@
    "stage": "open",
    "closed": false,
    "r": 0.0,
-   "checked": 1797938100000,
+   "checked": 1797940800000,
    "msg_id": null
   },
   {
@@ -77,7 +77,7 @@
    "i": 298,
    "side": "SHORT",
    "entry": 0.1257,
-   "sl": 0.12692679999999998,
+   "sl": 0.1257,
    "tp1": 0.12447320000000003,
    "tp2": 0.12324640000000006,
    "risk": 0.0012267999999999724,
@@ -90,10 +90,10 @@
    "t": 1797937200000,
    "T": 1797938099999,
    "symbol": "ADAUSDT",
-   "stage": "open",
+   "stage": "tp1",
    "closed": false,
    "r": 0.0,
-   "checked": 1797938100000,
+   "checked": 1797940800000,
    "msg_id": null
   }
  ],
