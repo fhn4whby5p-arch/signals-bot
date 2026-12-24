@@ -21,7 +21,7 @@
    "stage": "open",
    "closed": false,
    "r": 0.0,
-   "checked": 1798147800000,
+   "checked": 1798150500000,
    "msg_id": null
   },
   {
@@ -45,7 +45,7 @@
    "stage": "open",
    "closed": false,
    "r": 0.0,
-   "checked": 1798147800000,
+   "checked": 1798150500000,
    "msg_id": null
   },
   {
@@ -69,7 +69,7 @@
    "stage": "open",
    "closed": false,
    "r": 0.0,
-   "checked": 1798147800000,
+   "checked": 1798150500000,
    "msg_id": null
   },
   {
@@ -93,7 +93,7 @@
    "stage": "open",
    "closed": false,
    "r": 0.0,
-   "checked": 1798147800000,
+   "checked": 1798150500000,
    "msg_id": null
   },
   {
@@ -117,7 +117,7 @@
    "stage": "open",
    "closed": false,
    "r": 0.0,
-   "checked": 1798147800000,
+   "checked": 1798150500000,
    "msg_id": null
   },
   {
@@ -125,7 +125,7 @@
    "i": 298,
    "side": "LONG",
    "entry": 7.814,
-   "sl": 7.733258999999999,
+   "sl": 7.814,
    "tp1": 7.894741000000001,
    "tp2": 7.975482000000001,
    "risk": 0.08074100000000062,
@@ -138,10 +138,10 @@
    "t": 1798145100000,
    "T": 1798145999999,
    "symbol": "LINKUSDT",
-   "stage": "open",
+   "stage": "tp1",
    "closed": false,
    "r": 0.0,
-   "checked": 1798147800000,
+   "checked": 1798150500000,
    "msg_id": null
   },
   {
@@ -165,7 +165,7 @@
    "stage": "open",
    "closed": false,
    "r": 0.0,
-   "checked": 1798147800000,
+   "checked": 1798150500000,
    "msg_id": null
   }
  ],
